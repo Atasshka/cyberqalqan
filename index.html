@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberQalqan — Free Digital Safety Training</title>
+  <meta name="description" content="Non-commercial volunteer initiative providing free cybersecurity and digital hygiene workshops for senior citizens and school students.">
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <!-- Open Graph tags for Task 4 -->
+  <meta property="og:title" content="CyberQalqan — Free Digital Safety Training">
+  <meta property="og:description" content="Protecting seniors and students from phone scams, phishing, and online fraud. Book a free workshop or support our volunteers.">
+  <meta property="og:image" content="hero.webp">
+  <meta property="og:type" content="website">
+
+  <!-- Typography: max 2 font families -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">CyberQalqan</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#teach">What we teach</a></li>
+          <li><a href="#help">How to help</a></li>
+          <li><a href="#request" class="btn btn-small">Request session</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Free Digital Safety Training for Seniors &amp; Students</h1>
+          <p class="lead">Practical workshops on recognizing phone scams, phishing links, and protecting mobile banking and social accounts.</p>
+          <div class="hero-actions">
+            <a href="#request" class="btn btn-primary">Request a free session</a>
+            <a href="#help" class="btn btn-secondary">Support project</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="hero.webp" alt="Digital security shield protecting personal devices and online accounts" width="800" height="533">
+        </div>
+      </div>
+    </section>
+
+    <!-- What we teach -->
+    <section id="teach" class="section">
+      <div class="container">
+        <h2>What we teach</h2>
+        <p class="section-desc">Each 60-minute session focuses on real-world threats and hands-on practice on participants' own devices.</p>
+        <div class="grid-4">
+          <article class="card">
+            <h3>Passwords &amp; 2FA</h3>
+            <p>Creating strong passphrases and enabling two-factor authentication on messengers and email.</p>
+          </article>
+          <article class="card">
+            <h3>Scam Calls &amp; Phishing</h3>
+            <p>Recognizing fake bank security calls, fraudulent SMS links, and urgent messages from impostors.</p>
+          </article>
+          <article class="card">
+            <h3>Safe Mobile Banking</h3>
+            <p>Checking payment recipients, setting transaction limits, and protecting banking apps from remote access.</p>
+          </article>
+          <article class="card">
+            <h3>Social Media Privacy</h3>
+            <p>Configuring profile visibility, avoiding oversharing, and spotting fake giveaways in games and social networks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to help (Mandatory Block for Variant 7) -->
+    <section id="help" class="section section-alt">
+      <div class="container">
+        <h2>How to help</h2>
+        <p class="section-desc">CyberQalqan is a non-commercial project. All workshops are free thanks to community support.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Become a Volunteer</h3>
+            <p>Join our team of IT students and specialists conducting weekend workshops at schools and community centers.</p>
+            <a href="#request" class="btn btn-outline">Join as volunteer</a>
+          </article>
+          <article class="card card-highlight">
+            <h3>Make a Donation</h3>
+            <p>Your contribution funds printed cyber-hygiene guides and transport for volunteer teams.</p>
+            <div class="donation-tiers">
+              <button type="button" class="tier-btn">$5</button>
+              <button type="button" class="tier-btn active">$15</button>
+              <button type="button" class="tier-btn">$30</button>
+            </div>
+            <a href="#request" class="btn btn-primary full-width">Donate now</a>
+          </article>
+          <article class="card">
+            <h3>Spread the Word</h3>
+            <p>Share our free safety checklists with elderly relatives, school teachers, and neighborhood groups.</p>
+            <img src="volunteer.webp" alt="Three student volunteers preparing digital safety checklists for community workshops" width="800" height="500" loading="lazy">
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Request Form -->
+    <section id="request" class="section">
+      <div class="container form-wrapper">
+        <h2>Request a free session</h2>
+        <p class="section-desc">Leave your details and our coordinator will contact you within 24 hours to schedule a workshop.</p>
+        
+        <form action="https://formspree.io/f/xaejywgn" method="POST" class="contact-form">
+          <!-- Honeypot field against automated bots (Task 6) -->
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="e.g., Aigerim K." required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone or Telegram</label>
+            <input type="text" id="phone" name="phone" placeholder="+7 (700) 000-00-00 or @username" required>
+          </div>
+
+          <div class="form-group">
+            <label for="group">Group Type</label>
+            <select id="group" name="group">
+              <option value="seniors">Senior Citizens Group (60+)</option>
+              <option value="school">School Class (Ages 12–16)</option>
+              <option value="volunteer">I want to join as a Volunteer / Donor</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="date" required>
+          </div>
+
+          <p class="privacy-note">
+            By submitting this form, you consent to the processing of your personal data (name and contact details) solely for organizing the requested workshop, in accordance with the Law of the Republic of Kazakhstan "On Personal Data and Their Protection".
+          </p>
+
+          <button type="submit" class="btn btn-primary full-width">Send Request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 CyberQalqan Non-Commercial Initiative. Almaty, Kazakhstan.</p>
+      <p><a href="#request">Contact Coordinators</a> &middot; <a href="#help">Public Reports</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
